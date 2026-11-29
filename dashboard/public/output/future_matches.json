@@ -1,20 +1,6 @@
 {
   "matches": [
     {
-      "date": "2026-11-29",
-      "weekday": "Sunday",
-      "time": "14:30",
-      "match_name": "Feyenoord - Ajax",
-      "commentators": "Frank & Corné",
-      "competition": "VriendenLoterij Eredivisie",
-      "tv_channel": null,
-      "tv_category": "Unknown",
-      "home_away": "Uit",
-      "opponent": "Feyenoord",
-      "opponent_position": 5,
-      "predicted_listeners": 29057
-    },
-    {
       "date": "2026-12-03",
       "weekday": "Thursday",
       "time": null,
@@ -33,7 +19,7 @@
       "weekday": "Sunday",
       "time": "14:30",
       "match_name": "Ajax - FC Utrecht",
-      "commentators": "Diederik & Daaf",
+      "commentators": "Bas & Daaf",
       "competition": "VriendenLoterij Eredivisie",
       "tv_channel": null,
       "tv_category": "Unknown",
