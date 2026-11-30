@@ -7200,6 +7200,62 @@
         "freq": 2.76,
         "completion": 26.0
       }
+    },
+    {
+      "date": "2026-11-29",
+      "match_name": "Feyenoord - Ajax",
+      "listeners": 7685,
+      "peakHour": "17:38u",
+      "peakValue": 3615,
+      "successRate": 93.9,
+      "platform": {
+        "labels": [
+          "iOS-app",
+          "Webbrowser",
+          "Android-app",
+          "Overig",
+          "Relay/herdistributie"
+        ],
+        "values": [
+          31.7,
+          8.7,
+          3.9,
+          0.0,
+          55.6
+        ],
+        "colors": [
+          "#d2122e",
+          "#f7c8d0",
+          "#9ca3af",
+          "#c8c8c8",
+          "#f4a6b3"
+        ]
+      },
+      "geo": {
+        "labels": [
+          "Nederland",
+          "Belgie",
+          "Duitsland",
+          "Frankrijk",
+          "VS",
+          "Overig"
+        ],
+        "values": [
+          86.9,
+          2.5,
+          1.4,
+          1.3,
+          1.1,
+          6.7
+        ]
+      },
+      "preroll": {
+        "bereik": 7118,
+        "bereikPct": 92.6,
+        "impressies": 19844,
+        "freq": 2.79,
+        "completion": 48.3
+      }
     }
   ]
 }

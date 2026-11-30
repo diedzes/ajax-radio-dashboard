@@ -1,5 +1,5 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "duos": [
     {
       "duo": "Diederik & Errol",
@@ -45,9 +45,9 @@
     },
     {
       "duo": "Corné & Diederik",
-      "matches_count": 33,
-      "avg": 32581.79,
-      "median": 30728,
+      "matches_count": 34,
+      "avg": 31849.53,
+      "median": 30581,
       "max": 70621
     },
     {

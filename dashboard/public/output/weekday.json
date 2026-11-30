@@ -1,5 +1,5 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "weekdays": [
     {
       "weekday": "Tuesday",
@@ -35,10 +35,10 @@
     },
     {
       "weekday": "Sunday",
-      "matches_count": 55,
+      "matches_count": 56,
       "min": 3589,
-      "avg": 35543.33,
-      "median": 33752,
+      "avg": 35045.86,
+      "median": 33641,
       "max": 70621
     }
   ]
