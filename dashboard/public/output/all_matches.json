@@ -8,9 +8,9 @@
       "commentators": "Diederik & Corné",
       "listeners": 7685,
       "competition": "VriendenLoterij Eredivisie",
-      "tv_channel": null,
-      "score": null,
-      "result": null,
+      "tv_channel": "ESPN1",
+      "score": "1-1",
+      "result": "D",
       "home_away": "Uit"
     },
     {
@@ -22,8 +22,8 @@
       "listeners": 5643,
       "competition": "UEFA Conference League",
       "tv_channel": "ZIGGO",
-      "score": null,
-      "result": null,
+      "score": "4-0",
+      "result": "W",
       "home_away": "Thuis"
     },
     {

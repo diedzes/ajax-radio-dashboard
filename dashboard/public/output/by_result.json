@@ -3,17 +3,17 @@
   "results": [
     {
       "result": "W",
-      "matches_count": 71,
-      "avg": 36326.61,
-      "median": 33231,
+      "matches_count": 72,
+      "avg": 35900.44,
+      "median": 33058,
       "min": 4670,
       "max": 78753
     },
     {
       "result": "D",
-      "matches_count": 29,
-      "avg": 26509.83,
-      "median": 28074,
+      "matches_count": 30,
+      "avg": 25882.33,
+      "median": 27804,
       "min": 3589,
       "max": 53547
     },
