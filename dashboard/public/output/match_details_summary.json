@@ -7256,6 +7256,62 @@
         "freq": 2.79,
         "completion": 48.3
       }
+    },
+    {
+      "date": "2026-12-03",
+      "match_name": "Ajax - FC Den Bosch",
+      "listeners": 3746,
+      "peakHour": "23:52u",
+      "peakValue": 1192,
+      "successRate": 91.4,
+      "platform": {
+        "labels": [
+          "iOS-app",
+          "Webbrowser",
+          "Android-app",
+          "Relay/herdistributie",
+          "Overig"
+        ],
+        "values": [
+          65.5,
+          8.3,
+          3.6,
+          22.2,
+          0.4
+        ],
+        "colors": [
+          "#d2122e",
+          "#f7c8d0",
+          "#9ca3af",
+          "#f4a6b3",
+          "#c8c8c8"
+        ]
+      },
+      "geo": {
+        "labels": [
+          "Nederland",
+          "Belgie",
+          "VS",
+          "Duitsland",
+          "Frankrijk",
+          "Overig"
+        ],
+        "values": [
+          89.5,
+          2.8,
+          1.6,
+          1.4,
+          0.7,
+          4.0
+        ]
+      },
+      "preroll": {
+        "bereik": 3328,
+        "bereikPct": 88.9,
+        "impressies": 7632,
+        "freq": 2.29,
+        "completion": 32.9
+      }
     }
   ]
 }

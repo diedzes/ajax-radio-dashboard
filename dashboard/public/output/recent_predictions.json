@@ -1,12 +1,6 @@
 {
   "matches": [
     {
-      "date": "2026-10-18",
-      "match_name": "FC Groningen - Ajax",
-      "listeners": 33531,
-      "predicted_listeners": 40076
-    },
-    {
       "date": "2026-10-22",
       "match_name": "Ajax - Atalanta",
       "listeners": 22983,
@@ -59,6 +53,12 @@
       "match_name": "Feyenoord - Ajax",
       "listeners": 7685,
       "predicted_listeners": 28320
+    },
+    {
+      "date": "2026-12-03",
+      "match_name": "Ajax - FC Den Bosch",
+      "listeners": 3746,
+      "predicted_listeners": 40381
     }
   ]
 }

@@ -3,9 +3,9 @@
   "home_away": [
     {
       "home_away": "Thuis",
-      "matches_count": 68,
-      "avg": 33580.72,
-      "median": 30365,
+      "matches_count": 69,
+      "avg": 33148.33,
+      "median": 30206,
       "min": 3589,
       "max": 78753
     },

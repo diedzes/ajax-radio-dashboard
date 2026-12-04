@@ -1,6 +1,19 @@
 {
   "matches": [
     {
+      "date": "2026-12-03",
+      "weekday": "Thursday",
+      "time": null,
+      "match_name": "Ajax - FC Den Bosch",
+      "commentators": "Diederik & Daaf",
+      "listeners": 3746,
+      "competition": "KNVB Beker",
+      "tv_channel": "ESPN1",
+      "score": "5-2",
+      "result": "W",
+      "home_away": "Thuis"
+    },
+    {
       "date": "2026-11-29",
       "weekday": "Sunday",
       "time": "14:30",

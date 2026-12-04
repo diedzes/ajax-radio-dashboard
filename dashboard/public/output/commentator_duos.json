@@ -58,13 +58,6 @@
       "max": 48968
     },
     {
-      "duo": "Daaf & Diederik",
-      "matches_count": 31,
-      "avg": 26909.84,
-      "median": 25215,
-      "max": 63480
-    },
-    {
       "duo": "Anne & Diederik",
       "matches_count": 6,
       "avg": 26495.67,
@@ -77,6 +70,13 @@
       "avg": 26401.73,
       "median": 21751,
       "max": 71250
+    },
+    {
+      "duo": "Daaf & Diederik",
+      "matches_count": 32,
+      "avg": 26185.97,
+      "median": 24969,
+      "max": 63480
     },
     {
       "duo": "Bas & Corné",
