@@ -1,6 +1,19 @@
 {
   "matches": [
     {
+      "date": "2026-12-06",
+      "weekday": "Sunday",
+      "time": "14:30",
+      "match_name": "Ajax - FC Utrecht",
+      "commentators": "Bas & Daaf",
+      "listeners": null,
+      "competition": "VriendenLoterij Eredivisie",
+      "tv_channel": null,
+      "score": null,
+      "result": null,
+      "home_away": "Thuis"
+    },
+    {
       "date": "2026-12-03",
       "weekday": "Thursday",
       "time": null,
