@@ -7312,6 +7312,62 @@
         "freq": 2.29,
         "completion": 32.9
       }
+    },
+    {
+      "date": "2026-12-06",
+      "match_name": "Ajax - FC Utrecht",
+      "listeners": 7982,
+      "peakHour": "17:22u",
+      "peakValue": 3721,
+      "successRate": 90.2,
+      "platform": {
+        "labels": [
+          "iOS-app",
+          "Android-app",
+          "Webbrowser",
+          "Relay/herdistributie",
+          "Overig"
+        ],
+        "values": [
+          60.8,
+          7.2,
+          12.8,
+          18.9,
+          0.2
+        ],
+        "colors": [
+          "#d2122e",
+          "#9ca3af",
+          "#f7c8d0",
+          "#f4a6b3",
+          "#c8c8c8"
+        ]
+      },
+      "geo": {
+        "labels": [
+          "Nederland",
+          "Belgie",
+          "Frankrijk",
+          "Duitsland",
+          "VK",
+          "Overig"
+        ],
+        "values": [
+          90.9,
+          1.8,
+          1.0,
+          1.0,
+          0.8,
+          4.4
+        ]
+      },
+      "preroll": {
+        "bereik": 7282,
+        "bereikPct": 91.2,
+        "impressies": 18631,
+        "freq": 2.56,
+        "completion": 46.6
+      }
     }
   ]
 }

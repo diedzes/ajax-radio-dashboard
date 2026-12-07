@@ -1,11 +1,11 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "home_away": [
     {
       "home_away": "Thuis",
-      "matches_count": 69,
-      "avg": 33148.33,
-      "median": 30206,
+      "matches_count": 70,
+      "avg": 32788.81,
+      "median": 29905,
       "min": 3589,
       "max": 78753
     },

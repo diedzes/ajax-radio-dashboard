@@ -1,12 +1,6 @@
 {
   "matches": [
     {
-      "date": "2026-10-22",
-      "match_name": "Ajax - Atalanta",
-      "listeners": 22983,
-      "predicted_listeners": 22565
-    },
-    {
       "date": "2026-10-25",
       "match_name": "Sparta Rotterdam - Ajax",
       "listeners": 32519,
@@ -28,19 +22,19 @@
       "date": "2026-11-08",
       "match_name": "FC Twente - Ajax",
       "listeners": 24723,
-      "predicted_listeners": 28320
+      "predicted_listeners": 27642
     },
     {
       "date": "2026-11-15",
       "match_name": "Ajax - Barcelona Legends",
       "listeners": 3589,
-      "predicted_listeners": 28320
+      "predicted_listeners": 27642
     },
     {
       "date": "2026-11-22",
       "match_name": "Ajax - ADO Den Haag",
       "listeners": 8110,
-      "predicted_listeners": 28320
+      "predicted_listeners": 27642
     },
     {
       "date": "2026-11-26",
@@ -52,13 +46,19 @@
       "date": "2026-11-29",
       "match_name": "Feyenoord - Ajax",
       "listeners": 7685,
-      "predicted_listeners": 28320
+      "predicted_listeners": 27642
     },
     {
       "date": "2026-12-03",
       "match_name": "Ajax - FC Den Bosch",
       "listeners": 3746,
       "predicted_listeners": 40381
+    },
+    {
+      "date": "2026-12-06",
+      "match_name": "Ajax - FC Utrecht",
+      "listeners": 7982,
+      "predicted_listeners": 27642
     }
   ]
 }
