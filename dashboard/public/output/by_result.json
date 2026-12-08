@@ -3,9 +3,9 @@
   "results": [
     {
       "result": "W",
-      "matches_count": 73,
-      "avg": 35459.97,
-      "median": 32886,
+      "matches_count": 74,
+      "avg": 35088.65,
+      "median": 32702,
       "min": 3746,
       "max": 78753
     },
