@@ -1,6 +1,19 @@
 {
   "matches": [
     {
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "time": "21:00",
+      "match_name": "STVV - Ajax",
+      "commentators": "Diederik & Daaf",
+      "listeners": null,
+      "competition": "UEFA Conference League",
+      "tv_channel": null,
+      "score": null,
+      "result": null,
+      "home_away": "Uit"
+    },
+    {
       "date": "2026-12-06",
       "weekday": "Sunday",
       "time": "14:30",
