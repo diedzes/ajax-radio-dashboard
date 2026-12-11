@@ -7368,6 +7368,62 @@
         "freq": 2.56,
         "completion": 46.6
       }
+    },
+    {
+      "date": "2026-12-10",
+      "match_name": "STVV - Ajax",
+      "listeners": 3548,
+      "peakHour": "23:53u",
+      "peakValue": 1547,
+      "successRate": 85.1,
+      "platform": {
+        "labels": [
+          "iOS-app",
+          "Webbrowser",
+          "Android-app",
+          "Relay/herdistributie",
+          "Overig"
+        ],
+        "values": [
+          26.1,
+          20.2,
+          8.9,
+          44.7,
+          0.2
+        ],
+        "colors": [
+          "#d2122e",
+          "#f7c8d0",
+          "#9ca3af",
+          "#f4a6b3",
+          "#c8c8c8"
+        ]
+      },
+      "geo": {
+        "labels": [
+          "Nederland",
+          "Belgie",
+          "VS",
+          "Duitsland",
+          "VK",
+          "Overig"
+        ],
+        "values": [
+          77.3,
+          5.7,
+          2.7,
+          2.0,
+          1.7,
+          10.7
+        ]
+      },
+      "preroll": {
+        "bereik": 3365,
+        "bereikPct": 94.9,
+        "impressies": 8400,
+        "freq": 2.5,
+        "completion": 62.5
+      }
     }
   ]
 }

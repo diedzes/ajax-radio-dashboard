@@ -1,5 +1,5 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "commentators": [
     {
       "commentator": "Errol",
@@ -35,18 +35,18 @@
     },
     {
       "commentator": "Diederik",
-      "matches_count": 118,
-      "min": 3589,
-      "avg": 30080.29,
-      "median": 26485,
+      "matches_count": 119,
+      "min": 3548,
+      "avg": 29857.33,
+      "median": 25820,
       "max": 78753
     },
     {
       "commentator": "Daaf",
-      "matches_count": 36,
-      "min": 3746,
-      "avg": 27105.92,
-      "median": 25517,
+      "matches_count": 37,
+      "min": 3548,
+      "avg": 26469.22,
+      "median": 25215,
       "max": 63480
     },
     {

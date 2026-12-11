@@ -1,16 +1,10 @@
 {
   "matches": [
     {
-      "date": "2026-10-25",
-      "match_name": "Sparta Rotterdam - Ajax",
-      "listeners": 32519,
-      "predicted_listeners": 40076
-    },
-    {
       "date": "2026-10-31",
       "match_name": "Ajax - AZ",
       "listeners": 29605,
-      "predicted_listeners": 22565
+      "predicted_listeners": 21804
     },
     {
       "date": "2026-11-05",
@@ -59,6 +53,12 @@
       "match_name": "Ajax - FC Utrecht",
       "listeners": 7982,
       "predicted_listeners": 27642
+    },
+    {
+      "date": "2026-12-10",
+      "match_name": "STVV - Ajax",
+      "listeners": 3548,
+      "predicted_listeners": 21804
     }
   ]
 }
