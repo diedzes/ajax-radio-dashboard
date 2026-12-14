@@ -7424,6 +7424,62 @@
         "freq": 2.5,
         "completion": 62.5
       }
+    },
+    {
+      "date": "2026-12-13",
+      "match_name": "Ajax - SC Cambuur Leeuwarden",
+      "listeners": 4237,
+      "peakHour": "22:53u",
+      "peakValue": 2411,
+      "successRate": 92.2,
+      "platform": {
+        "labels": [
+          "iOS-app",
+          "Android-app",
+          "Webbrowser",
+          "Relay/herdistributie",
+          "Overig"
+        ],
+        "values": [
+          45.4,
+          10.7,
+          28.3,
+          15.4,
+          0.2
+        ],
+        "colors": [
+          "#d2122e",
+          "#9ca3af",
+          "#f7c8d0",
+          "#f4a6b3",
+          "#c8c8c8"
+        ]
+      },
+      "geo": {
+        "labels": [
+          "Nederland",
+          "Belgie",
+          "VS",
+          "Frankrijk",
+          "Duitsland",
+          "Overig"
+        ],
+        "values": [
+          82.1,
+          3.2,
+          1.9,
+          1.7,
+          1.5,
+          9.5
+        ]
+      },
+      "preroll": {
+        "bereik": 3971,
+        "bereikPct": 93.7,
+        "impressies": 9453,
+        "freq": 2.38,
+        "completion": 65.1
+      }
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "results": [
     {
       "result": "W",
-      "matches_count": 74,
-      "avg": 35088.65,
-      "median": 32702,
+      "matches_count": 75,
+      "avg": 34677.29,
+      "median": 32519,
       "min": 3746,
       "max": 78753
     },
@@ -19,10 +19,10 @@
     },
     {
       "result": "L",
-      "matches_count": 28,
-      "avg": 21677.82,
-      "median": 20098,
-      "min": 11844,
+      "matches_count": 29,
+      "avg": 21052.66,
+      "median": 19979,
+      "min": 3548,
       "max": 48549
     }
   ]

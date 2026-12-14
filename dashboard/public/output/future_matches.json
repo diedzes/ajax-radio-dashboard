@@ -25,7 +25,7 @@
       "tv_category": "Unknown",
       "home_away": "Uit",
       "opponent": "Go Ahead Eagles",
-      "opponent_position": 10,
+      "opponent_position": 11,
       "predicted_listeners": 40076
     },
     {
@@ -40,7 +40,63 @@
       "home_away": "Uit",
       "opponent": "Willem II",
       "opponent_position": 18,
-      "predicted_listeners": 29776
+      "predicted_listeners": 28754
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "Wednesday",
+      "time": null,
+      "match_name": "Ajax - Feyenoord/GVV",
+      "commentators": "Daaf & ??",
+      "competition": "KNVB Beker",
+      "tv_channel": null,
+      "tv_category": "Unknown",
+      "home_away": "Thuis",
+      "opponent": "Feyenoord/GVV",
+      "opponent_position": null,
+      "predicted_listeners": 40381
+    },
+    {
+      "date": "2027-01-17",
+      "weekday": "Sunday",
+      "time": "14:30",
+      "match_name": "Ajax - FC Groningen",
+      "commentators": "Diederik & Daaf",
+      "competition": "VriendenLoterij Eredivisie",
+      "tv_channel": null,
+      "tv_category": "Unknown",
+      "home_away": "Thuis",
+      "opponent": "FC Groningen",
+      "opponent_position": 8,
+      "predicted_listeners": 27642
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "Saturday",
+      "time": "16:30",
+      "match_name": "Ajax - Telstar",
+      "commentators": "Diederik & Corné",
+      "competition": "VriendenLoterij Eredivisie",
+      "tv_channel": null,
+      "tv_category": "Unknown",
+      "home_away": "Thuis",
+      "opponent": "Telstar",
+      "opponent_position": 16,
+      "predicted_listeners": 40076
+    },
+    {
+      "date": "2027-01-31",
+      "weekday": "Sunday",
+      "time": "12:15",
+      "match_name": "sc Heerenveen - Ajax",
+      "commentators": "Diederik",
+      "competition": "VriendenLoterij Eredivisie",
+      "tv_channel": null,
+      "tv_category": "Unknown",
+      "home_away": "Uit",
+      "opponent": "sc Heerenveen",
+      "opponent_position": 3,
+      "predicted_listeners": 27642
     }
   ]
 }

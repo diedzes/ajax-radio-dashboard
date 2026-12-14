@@ -1,12 +1,6 @@
 {
   "matches": [
     {
-      "date": "2026-10-31",
-      "match_name": "Ajax - AZ",
-      "listeners": 29605,
-      "predicted_listeners": 21804
-    },
-    {
       "date": "2026-11-05",
       "match_name": "FC Midtjylland - Ajax",
       "listeners": 14934,
@@ -59,6 +53,12 @@
       "match_name": "STVV - Ajax",
       "listeners": 3548,
       "predicted_listeners": 21804
+    },
+    {
+      "date": "2026-12-13",
+      "match_name": "Ajax - SC Cambuur Leeuwarden",
+      "listeners": 4237,
+      "predicted_listeners": 28754
     }
   ]
 }

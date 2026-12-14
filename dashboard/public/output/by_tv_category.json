@@ -1,19 +1,19 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "categories": [
     {
       "category": "Half-open",
-      "matches_count": 39,
-      "avg": 22299.08,
-      "median": 20042,
-      "min": 3589,
+      "matches_count": 40,
+      "avg": 21830.3,
+      "median": 20010,
+      "min": 3548,
       "max": 51757
     },
     {
       "category": "Open",
-      "matches_count": 37,
-      "avg": 32739.92,
-      "median": 28074,
+      "matches_count": 38,
+      "avg": 31989.84,
+      "median": 27817,
       "min": 3746,
       "max": 63480
     },
