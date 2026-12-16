@@ -2,8 +2,8 @@
   "show_id": "62011",
   "feed_url": "https://feeds.transistor.fm/ajax-podcast",
   "window": {
-    "start_date": "15-12-2024",
-    "end_date": "15-12-2026"
+    "start_date": "16-12-2024",
+    "end_date": "16-12-2026"
   },
   "episodes": [
     {
@@ -12,7 +12,7 @@
       "published_at": "2026-12-01T06:00:00.000Z",
       "duration_in_mmss": "34:04",
       "share_url": "https://share.transistor.fm/s/0265d27b",
-      "total_downloads": 861
+      "total_downloads": 865
     },
     {
       "id": "3471494",
@@ -20,7 +20,7 @@
       "published_at": "2026-08-14T08:30:00.000Z",
       "duration_in_mmss": "38:50",
       "share_url": "https://share.transistor.fm/s/ad71a153",
-      "total_downloads": 1628
+      "total_downloads": 1629
     },
     {
       "id": "3248331",
@@ -28,7 +28,7 @@
       "published_at": "2026-05-15T04:00:00.000Z",
       "duration_in_mmss": "17:54",
       "share_url": "https://share.transistor.fm/s/3060cc9d",
-      "total_downloads": 1861
+      "total_downloads": 1864
     },
     {
       "id": "3207217",
@@ -36,7 +36,7 @@
       "published_at": "2026-05-01T04:00:00.000Z",
       "duration_in_mmss": "17:34",
       "share_url": "https://share.transistor.fm/s/7c25eb6d",
-      "total_downloads": 962
+      "total_downloads": 963
     },
     {
       "id": "3174656",
@@ -44,7 +44,7 @@
       "published_at": "2026-04-17T04:00:00.000Z",
       "duration_in_mmss": "16:11",
       "share_url": "https://share.transistor.fm/s/7cf24d91",
-      "total_downloads": 1428
+      "total_downloads": 1430
     },
     {
       "id": "3142346",
@@ -68,7 +68,7 @@
       "published_at": "2026-03-13T05:00:00.000Z",
       "duration_in_mmss": "14:27",
       "share_url": "https://share.transistor.fm/s/17021602",
-      "total_downloads": 1184
+      "total_downloads": 1185
     },
     {
       "id": "3042477",
@@ -492,7 +492,7 @@
       "published_at": "2021-07-11T05:43:00.000Z",
       "duration_in_mmss": "53:38",
       "share_url": "https://share.transistor.fm/s/25e45dfd",
-      "total_downloads": 452
+      "total_downloads": 453
     },
     {
       "id": "2366389",
@@ -596,7 +596,7 @@
       "published_at": "2020-11-15T23:01:00.000Z",
       "duration_in_mmss": "37:40",
       "share_url": "https://share.transistor.fm/s/5652af5e",
-      "total_downloads": 90
+      "total_downloads": 91
     },
     {
       "id": "2366376",
