@@ -1,5 +1,5 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "commentators": [
     {
       "commentator": "Errol",
@@ -42,14 +42,6 @@
       "max": 39376
     },
     {
-      "commentator": "Daaf",
-      "matches_count": 38,
-      "min": 1774,
-      "avg": 12942.08,
-      "median": 12484,
-      "max": 31740
-    },
-    {
       "commentator": "Anne",
       "matches_count": 8,
       "min": 7901,
@@ -58,12 +50,12 @@
       "max": 25964
     },
     {
-      "commentator": "Frank",
-      "matches_count": 13,
-      "min": 2821,
-      "avg": 12676.65,
-      "median": 10875,
-      "max": 35625
+      "commentator": "Daaf",
+      "matches_count": 39,
+      "min": 1682,
+      "avg": 12653.36,
+      "median": 12361,
+      "max": 31740
     },
     {
       "commentator": "Tom",
@@ -72,6 +64,14 @@
       "avg": 12620.0,
       "median": 12620,
       "max": 12620
+    },
+    {
+      "commentator": "Frank",
+      "matches_count": 14,
+      "min": 1682,
+      "avg": 11891.32,
+      "median": 10669,
+      "max": 35625
     },
     {
       "commentator": "Astrid",

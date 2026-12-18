@@ -7480,6 +7480,62 @@
         "freq": 2.38,
         "completion": 65.1
       }
+    },
+    {
+      "date": "2026-12-17",
+      "match_name": "Ajax - Getafe",
+      "listeners": 3364,
+      "peakHour": "23:57u",
+      "peakValue": 1707,
+      "successRate": 93.6,
+      "platform": {
+        "labels": [
+          "iOS-app",
+          "Android-app",
+          "Webbrowser",
+          "Relay/herdistributie",
+          "Overig"
+        ],
+        "values": [
+          18.7,
+          3.8,
+          12.2,
+          65.1,
+          0.1
+        ],
+        "colors": [
+          "#d2122e",
+          "#9ca3af",
+          "#f7c8d0",
+          "#f4a6b3",
+          "#c8c8c8"
+        ]
+      },
+      "geo": {
+        "labels": [
+          "Nederland",
+          "Belgie",
+          "VS",
+          "Duitsland",
+          "Frankrijk",
+          "Overig"
+        ],
+        "values": [
+          78.0,
+          4.0,
+          3.3,
+          2.1,
+          1.8,
+          10.9
+        ]
+      },
+      "preroll": {
+        "bereik": 3194,
+        "bereikPct": 95.0,
+        "impressies": 7510,
+        "freq": 2.35,
+        "completion": 66.8
+      }
     }
   ]
 }
