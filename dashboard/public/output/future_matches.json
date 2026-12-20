@@ -1,20 +1,6 @@
 {
   "matches": [
     {
-      "date": "2026-12-20",
-      "weekday": "Sunday",
-      "time": "16:45",
-      "match_name": "Go Ahead Eagles - Ajax",
-      "commentators": "Daaf & Frank",
-      "competition": "VriendenLoterij Eredivisie",
-      "tv_channel": null,
-      "tv_category": "Unknown",
-      "home_away": "Uit",
-      "opponent": "Go Ahead Eagles",
-      "opponent_position": 11,
-      "predicted_listeners": 40076
-    },
-    {
       "date": "2027-01-09",
       "weekday": "Saturday",
       "time": "20:00",
@@ -67,7 +53,7 @@
       "tv_category": "Unknown",
       "home_away": "Thuis",
       "opponent": "Telstar",
-      "opponent_position": 15,
+      "opponent_position": 16,
       "predicted_listeners": 40076
     },
     {
