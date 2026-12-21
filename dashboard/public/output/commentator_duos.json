@@ -1,5 +1,5 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "duos": [
     {
       "duo": "Diederik & Errol",
@@ -94,9 +94,9 @@
     },
     {
       "duo": "Daaf & Frank",
-      "matches_count": 2,
-      "avg": 18447.5,
-      "median": 18447,
+      "matches_count": 3,
+      "avg": 14368.33,
+      "median": 6210,
       "max": 33531
     },
     {

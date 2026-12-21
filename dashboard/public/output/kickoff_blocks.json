@@ -1,12 +1,12 @@
 {
-  "excluded_null_listeners": 1,
+  "excluded_null_listeners": 0,
   "kickoff_blocks": [
     {
       "kickoff_block": "15:00-17:59",
-      "matches_count": 25,
-      "min": 18000,
-      "avg": 40076.24,
-      "median": 39016,
+      "matches_count": 26,
+      "min": 6210,
+      "avg": 38773.69,
+      "median": 38922,
       "max": 71250
     },
     {

@@ -7536,6 +7536,62 @@
         "freq": 2.35,
         "completion": 66.8
       }
+    },
+    {
+      "date": "2026-12-20",
+      "match_name": "Go Ahead Eagles - Ajax",
+      "listeners": 6210,
+      "peakHour": "19:41u",
+      "peakValue": 3477,
+      "successRate": 95.8,
+      "platform": {
+        "labels": [
+          "Webbrowser",
+          "iOS-app",
+          "Android-app",
+          "Relay/herdistributie",
+          "Overig"
+        ],
+        "values": [
+          14.6,
+          28.1,
+          7.1,
+          50.2,
+          0.1
+        ],
+        "colors": [
+          "#f7c8d0",
+          "#d2122e",
+          "#9ca3af",
+          "#f4a6b3",
+          "#c8c8c8"
+        ]
+      },
+      "geo": {
+        "labels": [
+          "Nederland",
+          "Duitsland",
+          "Frankrijk",
+          "Spanje",
+          "VK",
+          "Overig"
+        ],
+        "values": [
+          83.5,
+          2.1,
+          2.0,
+          1.6,
+          1.1,
+          9.5
+        ]
+      },
+      "preroll": {
+        "bereik": 6016,
+        "bereikPct": 96.9,
+        "impressies": 16922,
+        "freq": 2.81,
+        "completion": 66.9
+      }
     }
   ]
 }

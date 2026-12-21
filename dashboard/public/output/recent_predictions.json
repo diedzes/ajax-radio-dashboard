@@ -1,12 +1,6 @@
 {
   "matches": [
     {
-      "date": "2026-11-08",
-      "match_name": "FC Twente - Ajax",
-      "listeners": 24723,
-      "predicted_listeners": 27642
-    },
-    {
       "date": "2026-11-15",
       "match_name": "Ajax - Barcelona Legends",
       "listeners": 3589,
@@ -59,6 +53,12 @@
       "match_name": "Ajax - Getafe",
       "listeners": 3364,
       "predicted_listeners": 21095
+    },
+    {
+      "date": "2026-12-20",
+      "match_name": "Go Ahead Eagles - Ajax",
+      "listeners": 6210,
+      "predicted_listeners": 38774
     }
   ]
 }
