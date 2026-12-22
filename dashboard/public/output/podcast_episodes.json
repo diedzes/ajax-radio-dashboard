@@ -2,8 +2,8 @@
   "show_id": "62011",
   "feed_url": "https://feeds.transistor.fm/ajax-podcast",
   "window": {
-    "start_date": "21-12-2024",
-    "end_date": "21-12-2026"
+    "start_date": "22-12-2024",
+    "end_date": "22-12-2026"
   },
   "episodes": [
     {
@@ -12,7 +12,7 @@
       "published_at": "2026-12-01T06:00:00.000Z",
       "duration_in_mmss": "34:04",
       "share_url": "https://share.transistor.fm/s/0265d27b",
-      "total_downloads": 902
+      "total_downloads": 910
     },
     {
       "id": "3471494",
@@ -596,7 +596,7 @@
       "published_at": "2020-11-15T23:01:00.000Z",
       "duration_in_mmss": "37:40",
       "share_url": "https://share.transistor.fm/s/5652af5e",
-      "total_downloads": 91
+      "total_downloads": 92
     },
     {
       "id": "2366376",
@@ -644,7 +644,7 @@
       "published_at": "2020-03-31T06:34:40.000Z",
       "duration_in_mmss": "26:11",
       "share_url": "https://share.transistor.fm/s/f546164a",
-      "total_downloads": 144
+      "total_downloads": 145
     },
     {
       "id": "2366370",
