@@ -2,8 +2,8 @@
   "show_id": "62011",
   "feed_url": "https://feeds.transistor.fm/ajax-podcast",
   "window": {
-    "start_date": "27-12-2024",
-    "end_date": "27-12-2026"
+    "start_date": "28-12-2024",
+    "end_date": "28-12-2026"
   },
   "episodes": [
     {
@@ -12,7 +12,7 @@
       "published_at": "2026-12-01T06:00:00.000Z",
       "duration_in_mmss": "34:04",
       "share_url": "https://share.transistor.fm/s/0265d27b",
-      "total_downloads": 948
+      "total_downloads": 953
     },
     {
       "id": "3471494",
@@ -20,7 +20,7 @@
       "published_at": "2026-08-14T08:30:00.000Z",
       "duration_in_mmss": "38:50",
       "share_url": "https://share.transistor.fm/s/ad71a153",
-      "total_downloads": 1638
+      "total_downloads": 1639
     },
     {
       "id": "3248331",
@@ -28,7 +28,7 @@
       "published_at": "2026-05-15T04:00:00.000Z",
       "duration_in_mmss": "17:54",
       "share_url": "https://share.transistor.fm/s/3060cc9d",
-      "total_downloads": 1869
+      "total_downloads": 1870
     },
     {
       "id": "3207217",
@@ -52,7 +52,7 @@
       "published_at": "2026-04-03T04:00:00.000Z",
       "duration_in_mmss": "16:28",
       "share_url": "https://share.transistor.fm/s/57b3e140",
-      "total_downloads": 974
+      "total_downloads": 975
     },
     {
       "id": "3117158",
@@ -364,7 +364,7 @@
       "published_at": "2023-12-01T15:01:55.000Z",
       "duration_in_mmss": "11:59",
       "share_url": "https://share.transistor.fm/s/02064386",
-      "total_downloads": 73
+      "total_downloads": 74
     },
     {
       "id": "2366405",
@@ -740,7 +740,7 @@
       "published_at": "2019-12-30T00:15:00.000Z",
       "duration_in_mmss": "30:55",
       "share_url": "https://share.transistor.fm/s/ebd1dab3",
-      "total_downloads": 52
+      "total_downloads": 53
     },
     {
       "id": "2366358",
@@ -924,7 +924,7 @@
       "published_at": "2019-07-21T22:15:00.000Z",
       "duration_in_mmss": "35:01",
       "share_url": "https://share.transistor.fm/s/8bfd4d13",
-      "total_downloads": 64
+      "total_downloads": 65
     },
     {
       "id": "2366335",
@@ -932,7 +932,7 @@
       "published_at": "2019-05-16T12:00:00.000Z",
       "duration_in_mmss": "24:01",
       "share_url": "https://share.transistor.fm/s/b9a54b04",
-      "total_downloads": 67
+      "total_downloads": 68
     },
     {
       "id": "2366334",
@@ -948,7 +948,7 @@
       "published_at": "2019-05-06T00:05:00.000Z",
       "duration_in_mmss": "39:48",
       "share_url": "https://share.transistor.fm/s/a29dc784",
-      "total_downloads": 63
+      "total_downloads": 64
     },
     {
       "id": "2366332",
@@ -972,7 +972,7 @@
       "published_at": "2019-04-14T22:15:00.000Z",
       "duration_in_mmss": "45:49",
       "share_url": "https://share.transistor.fm/s/17c63198",
-      "total_downloads": 63
+      "total_downloads": 64
     },
     {
       "id": "2366329",
